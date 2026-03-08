@@ -1,0 +1,5 @@
+Problem Type,Problem,Proposed Solution,Correct Result,Validation Status
+equation,x^2-5*x+6=0,"2,3","2,3",VALID
+derivative,x^3+2*x^2,3*x^2+4*x,3*x**2 + 4*x,VALID
+integration,2*x,x^2,x**2,VALID
+matrix,"[[1,2],[3,4]]",-2,-2,VALID

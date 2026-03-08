@@ -1,0 +1,5 @@
+problem_type,problem,proposed_solution
+equation,"x^2-5*x+6=0","2,3"
+derivative,"x^3+2*x^2","3*x^2+4*x"
+integration,"2*x","x^2"
+matrix,"[[1,2],[3,4]]","-2"
